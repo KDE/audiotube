@@ -46,6 +46,7 @@ SPDX-License-Identifier: CC0-1.0
   <name xml:lang="sv">AudioTube</name>
   <name xml:lang="tr">AudioTube</name>
   <name xml:lang="uk">AudioTube</name>
+  <name xml:lang="uz">AudioTube</name>
   <name xml:lang="zh-CN">AudioTube</name>
   <name xml:lang="zh-TW">AudioTube</name>
   <summary>YouTube Music app</summary>
@@ -84,6 +85,7 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="tr">YouTube Müzik Uygulaması</summary>
   <summary xml:lang="ug">YouTube نەغمە ئەپى</summary>
   <summary xml:lang="uk">Музична програма для YouTube</summary>
+  <summary xml:lang="uz">YouTube Music ilovasi</summary>
   <summary xml:lang="zh-CN">YouTube 音乐应用</summary>
   <summary xml:lang="zh-TW">YouTube Music 應用程式</summary>
   <metadata_license>CC0-1.0</metadata_license>
@@ -180,6 +182,7 @@ SPDX-License-Identifier: CC0-1.0
           <li xml:lang="sv">Lägg till bibliotekssida som visar favoriter och mest spelade låtar</li>
           <li xml:lang="tr">Favori ve en çok çalınan şarkıları gösteren bir kitaplık sayfası eklendi.</li>
           <li xml:lang="uk">Додано сторінку бібліотеки, на якій буде показано улюблені і найчастіше відтворювані композиції</li>
+          <li xml:lang="uz">Sevimlilar va eng köp tinglangan qöşiqlarni körsatadigan kutubxona sahifasi qöşildi</li>
           <li xml:lang="zh-CN">添加显示收藏夹和最常播放的歌曲的库页面</li>
           <li xml:lang="zh-TW">新增顯示最愛與最常播放歌曲的音樂庫頁面</li>
           <li>Improve layout of the search popup</li>
@@ -210,6 +213,7 @@ SPDX-License-Identifier: CC0-1.0
           <li xml:lang="sv">Förbättra layout för sökfönstret</li>
           <li xml:lang="tr">Arama açılır penceresinin yerleşimi iyileştirildi.</li>
           <li xml:lang="uk">Удосконалено компонування контекстної панелі пошуку</li>
+          <li xml:lang="uz">Qidiruv qalqib çiquvçi oynasi joylaşuvi yaxşilandi</li>
           <li xml:lang="zh-CN">改进搜索弹出窗口的布局</li>
           <li xml:lang="zh-TW">改善搜尋彈出視窗的佈局</li>
           <li>General performance improvements including startup</li>
@@ -240,6 +244,7 @@ SPDX-License-Identifier: CC0-1.0
           <li xml:lang="sv">Allmänna prestandaförbättringar inklusive start</li>
           <li xml:lang="tr">Başlangıç dahil genel başarım iyileştirmeleri yapıldı.</li>
           <li xml:lang="uk">Загальні удосконалення швидкодії, зокрема запуску</li>
+          <li xml:lang="uz">Umumiy unumdorlik, jumladan işga tuşiş tezligi yaxşilandi</li>
           <li xml:lang="zh-CN">常规性能改进，包括启动</li>
           <li xml:lang="zh-TW">一般效能改善，包含啟動效能</li>
         </ul>
@@ -277,6 +282,7 @@ SPDX-License-Identifier: CC0-1.0
           <li xml:lang="sv">Uppdatera versionen av ytmusicapi</li>
           <li xml:lang="tr">ytmusicapi sürümü güncellendi.</li>
           <li xml:lang="uk">Оновлено версію ytmusicapi</li>
+          <li xml:lang="uz">ytmusicapi versiyasi yangilandi</li>
           <li xml:lang="zh-CN">更新 ytmusicapi 版本</li>
           <li xml:lang="zh-TW">更新 ytmusicapi 版本</li>
           <li>General code-refactoring and translation updates</li>
@@ -307,6 +313,7 @@ SPDX-License-Identifier: CC0-1.0
           <li xml:lang="sv">Allmänna omstruktureringar av kod och översättningsuppdateringar</li>
           <li xml:lang="tr">Genel kod yeniden düzenleme ve çeviri güncellemeleri yapıldı.</li>
           <li xml:lang="uk">Загальне переформатування програмного коду та оновлення перекладів</li>
+          <li xml:lang="uz">Umumiy kodni qayta taşkil etiş va tarjima yangilanişlari</li>
           <li xml:lang="zh-CN">常规代码重构和翻译更新</li>
           <li xml:lang="zh-TW">一些程式碼重構與翻譯更新</li>
         </ul>
@@ -344,6 +351,7 @@ SPDX-License-Identifier: CC0-1.0
           <li xml:lang="sv">Uppdatera versionen av ytmusicapi</li>
           <li xml:lang="tr">ytmusicapi sürümü güncellendi.</li>
           <li xml:lang="uk">Оновлено версію ytmusicapi</li>
+          <li xml:lang="uz">ytmusicapi versiyasi yangilandi</li>
           <li xml:lang="zh-CN">更新 ytmusicapi 版本</li>
           <li xml:lang="zh-TW">更新 ytmusicapi 版本</li>
         </ul>
@@ -418,6 +426,7 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="sv">AudioTube kan söka på YouTube Music, lista album och artister, spela upp automatiskt genererade spellistor, album och låter dig sammanställa egna spellistor. Det är anpassat för mobiltelefoner och skrivbordsdatorer.</p>
     <p xml:lang="tr">AudioTube, YouTube Müzik’te arama yapabilir; albümleri, sanatçıları listeler; kendiliğinden üretilmiş çalma listelerini, albümleri çalar ve kendi çalma listenizi oluşturmanıza izin verir. Masaüstü bilgisayarlar ve cep telefonları için uyarlanmıştır.</p>
     <p xml:lang="uk">AudioTube може виконувати пошук на YouTube Music, показувати списки альбомів та виконавців, відтворювати створені автоматично списки відтворення, альбоми та надає вам змогу створювати власні списки відтворення. Програму адаптовано до мобільних телефонів та робочих станцій.</p>
+    <p xml:lang="uz">AudioTube YouTube Musicʼdan qidirişi, albomlar va ijroçilar röyxatini körsatişi, avtomatik yaratilgan pleylistlar va albomlarni ijro etişi hamda öz pleylistingizni tuziş imkonini beradi. U mobil telefonlar va iş stoli kompyuterlariga moslaştirilgan.</p>
     <p xml:lang="zh-CN">AudioTube 可以搜索 YouTube Music 的内容，列出专辑和艺人，播放自动生成的播放列表，还可以自行制作播放列表。适用于手机和台式电脑。</p>
     <p xml:lang="zh-TW">AudioTube 可以搜尋 YouTube Music、列出專輯與藝人、播放專輯或自動產生的播放清單，也讓您建立自己的播放清單。它同時設計給行動裝置與桌面電腦使用。</p>
   </description>
