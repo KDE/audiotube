@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the audiotube package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: audiotube\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-11 01:00+0000\n"
-"PO-Revision-Date: 2026-03-04 14:41+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -24,8 +25,8 @@ msgid ""
 "Running with untested version of ytmusicapi %1. If you experience errors, "
 "please report them to your distribution."
 msgstr ""
-"Darbojas ar nepārbaudītu „ytmusicapi“ versiju %1. Ja saskarieties ar kļūdām, "
-"ziņojiet par tām caur savu distributīvu."
+"Darbojas ar nepārbaudītu „ytmusicapi“ versiju %1. Ja saskaraties ar kļūdām, "
+"ziņojiet par tām savam distributīvam."
 
 #: contents/ui/AlbumPage.qml:69 contents/ui/LibraryPage.qml:39
 #: contents/ui/LibraryPage.qml:65 contents/ui/LibraryPage.qml:91
@@ -140,34 +141,34 @@ msgstr "Atcelt"
 #: contents/ui/dialogs/AddPlaylistDialog.qml:15
 #, kde-format
 msgid "Add playlist"
-msgstr "Pievienot repertuāru"
+msgstr "Pievienot atskaņošanas sarakstu"
 
 #: contents/ui/dialogs/AddPlaylistDialog.qml:21
 #: contents/ui/dialogs/RenamePlaylistDialog.qml:22
 #, kde-format
 msgid "Playlist Title"
-msgstr "Repertuāra nosaukums"
+msgstr "Atskaņošanas saraksta nosaukums"
 
 #: contents/ui/dialogs/AddPlaylistDialog.qml:26
 #: contents/ui/dialogs/RenamePlaylistDialog.qml:28
 #, kde-format
 msgid "Playlist Description"
-msgstr "Repertuāra apraksts"
+msgstr "Atskaņošanas saraksta apraksts"
 
 #: contents/ui/dialogs/ImportPlaylistDialog.qml:15
 #, kde-format
 msgid "Import playlist"
-msgstr "Importēt repertuāru"
+msgstr "Importēt atskaņošanas sarakstu"
 
 #: contents/ui/dialogs/ImportPlaylistDialog.qml:21
 #, kde-format
 msgid "Playlist URL (Youtube)"
-msgstr "Repertuāra URL („Youtube“)"
+msgstr "Atskaņošanas saraksta URL („YouTube“)"
 
 #: contents/ui/dialogs/PlaylistDialog.qml:15
 #, kde-format
 msgid "Add Song to Playlist"
-msgstr "Pievienot repertuāram dziesmu"
+msgstr "Pievienot dziesmu atskaņošanas sarakstam"
 
 #: contents/ui/dialogs/PlaylistDialog.qml:29
 #: contents/ui/LocalPlaylistsPage.qml:105
@@ -175,12 +176,12 @@ msgstr "Pievienot repertuāram dziesmu"
 #: contents/ui/LocalPlaylistsPage.qml:149
 #, kde-format
 msgid "New Playlist"
-msgstr "Jauns repertuārs"
+msgstr "Jauns atskaņošanas saraksts"
 
 #: contents/ui/dialogs/RenamePlaylistDialog.qml:16
 #, kde-format
 msgid "Rename playlist"
-msgstr "Pārdēvēt repertuāru"
+msgstr "Pārdēvēt atskaņošanas sarakstu"
 
 #: contents/ui/ExplorePage.qml:21
 #, kde-format
@@ -202,7 +203,7 @@ msgstr "Atskaņot tagad"
 #, kde-format
 msgctxt "@title:window"
 msgid "Home"
-msgstr "Mājas"
+msgstr "Sākums"
 
 #: contents/ui/LibraryPage.qml:32 contents/ui/LibraryPage.qml:135
 #: contents/ui/NavigationBar.qml:47 contents/ui/NavigationBar.qml:53
@@ -244,12 +245,12 @@ msgstr "Dziesmas vēl nav atskaņotas"
 #: contents/ui/SearchPage.qml:32 contents/ui/Sidebar.qml:212
 #, kde-format
 msgid "Playlists"
-msgstr "Repertuāri"
+msgstr "Atskaņošanas saraksti"
 
 #: contents/ui/LibraryPage.qml:453
 #, kde-format
 msgid "No Playlists Yet"
-msgstr "Vēl nav repertuāri"
+msgstr "Vēl nav atskaņošanas sarakstu"
 
 #: contents/ui/LibraryPage.qml:476 contents/ui/LibraryPage.qml:498
 #: contents/ui/LocalPlaylistsPage.qml:36 contents/ui/LocalPlaylistsPage.qml:58
@@ -266,19 +267,19 @@ msgstr "Dzēst"
 #: contents/ui/LocalPlaylistPage.qml:22
 #, kde-format
 msgid "Remove from Playlist"
-msgstr "Noņemt no repertuāra"
+msgstr "Noņemt no atskaņošanas saraksta"
 
 #: contents/ui/LocalPlaylistPage.qml:79
 #, kde-format
 msgid "This playlist is still empty"
-msgstr "Šis repertuārs joprojām ir tukšs"
+msgstr "Šis atskaņošanas saraksts joprojām ir tukšs"
 
 #: contents/ui/LocalPlaylistsPage.qml:113
 #: contents/ui/LocalPlaylistsPage.qml:136
 #: contents/ui/LocalPlaylistsPage.qml:154 contents/ui/PlaylistPage.qml:107
 #, kde-format
 msgid "Import Playlist"
-msgstr "Importēt repertuāru"
+msgstr "Importēt atskaņošanas sarakstu"
 
 #: contents/ui/Main.qml:164 main.cpp:52
 #, kde-format
@@ -350,7 +351,7 @@ msgstr "Kopīgot dziesmu"
 #: contents/ui/MaximizedPlayerPage.qml:819
 #, kde-format
 msgid "Add to a local playlist"
-msgstr "Pievienot lokālajam repertuāram"
+msgstr "Pievienot lokālam atskaņošanas sarakstam"
 
 #: contents/ui/MaximizedPlayerPage.qml:856
 #, kde-format
@@ -376,7 +377,7 @@ msgstr "Notīrīt rindu"
 #: contents/ui/MaximizedPlayerPage.qml:1148
 #, kde-format
 msgid "Shuffle Queue"
-msgstr "Jaukt rindu"
+msgstr "Sajaukt rindu"
 
 #: contents/ui/MaximizedPlayerPage.qml:1181
 #, kde-format
@@ -415,12 +416,12 @@ msgstr "Vēl nav dziesmu"
 #: contents/ui/PlaylistPage.qml:76
 #, kde-format
 msgid "Playlist successfully imported"
-msgstr "Repertuārs ir veiksmīgi importēts"
+msgstr "Atskaņošanas saraksts ir veiksmīgi importēts"
 
 #: contents/ui/PlaylistPage.qml:128
 #, kde-format
 msgid "Playlist"
-msgstr "Repertuārs"
+msgstr "Atskaņošanas saraksts"
 
 #: contents/ui/SearchHistoryPage.qml:82 contents/ui/SearchWithDropdown.qml:393
 #, kde-format
@@ -465,12 +466,12 @@ msgstr "Nav atbilstošu iepriekšējo meklēšanu"
 #: contents/ui/ShareMenu.qml:41
 #, kde-format
 msgid "Share to"
-msgstr "Kopīgot uz"
+msgstr "Kopīgot ar"
 
 #: contents/ui/Sidebar.qml:108
 #, kde-format
 msgid "Home"
-msgstr "Mājas"
+msgstr "Sākums"
 
 #: contents/ui/Sidebar.qml:176
 #, kde-format
@@ -505,7 +506,7 @@ msgstr "Noņemt no vēstures"
 #: contents/ui/SongMenu.qml:130
 #, kde-format
 msgid "Add to playlist"
-msgstr "Pievienot repertuāram"
+msgstr "Pievienot atskaņošanas sarakstam"
 
 #: main.cpp:54
 #, kde-format
@@ -516,7 +517,7 @@ msgstr "Straumējiet mūziku no „YouTube Music“"
 #: main.cpp:56
 #, kde-format
 msgid "© 2021–2024 Jonah Brüchert, 2021–2024 KDE Community"
-msgstr "© 2021—2024 Jonah Brüchert, 2021—2024 KDE kopiena"
+msgstr "© 2021–2024 Jonah Brüchert, 2021–2024 KDE kopiena"
 
 #: main.cpp:57
 #, kde-format
