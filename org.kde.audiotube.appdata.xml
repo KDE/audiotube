@@ -71,7 +71,7 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="ka">YouTube Music-ის აპი</summary>
   <summary xml:lang="ko">YouTube Music 앱</summary>
   <summary xml:lang="lt">„YouTube Music“ programa</summary>
-  <summary xml:lang="lv">„YouTube Music“ programma</summary>
+  <summary xml:lang="lv">„YouTube Music“ lietotne</summary>
   <summary xml:lang="nl">Muziektoepassing van YouTube</summary>
   <summary xml:lang="nn">YouTube Music-app</summary>
   <summary xml:lang="pl">Aplikacja do muzyki z YouTuba</summary>
@@ -203,7 +203,7 @@ SPDX-License-Identifier: CC0-1.0
           <li xml:lang="ka">გაუმჯობესდა ძებნის მხტუნარას განლაგება</li>
           <li xml:lang="ko">검색 팝업 레이아웃 개선</li>
           <li xml:lang="lt">Patobulintas paieškos iškylančiojo lango išdėstymas</li>
-          <li xml:lang="lv">Uzlabots meklēšanas uzlecošais logs</li>
+          <li xml:lang="lv">Uzlabots meklēšanas uznirstošā loga izkārtojums</li>
           <li xml:lang="nl">Verbeter de indeling van het zoekpop-upvenster.</li>
           <li xml:lang="nn">Forbetra utforming av søkje-sprettoppvindauget</li>
           <li xml:lang="pt-BR">Melhoria no layout da janela pop-up de pesquisa</li>
@@ -234,7 +234,7 @@ SPDX-License-Identifier: CC0-1.0
           <li xml:lang="ka">ზოგადი წარმადობის გაუმჯობესება, გაშვების ჩათვლით</li>
           <li xml:lang="ko">시작 등 일반적인 성능 개선</li>
           <li xml:lang="lt">Bendri našumo patobulinimai, įskaitant programos paleidimą</li>
-          <li xml:lang="lv">Pamata veiktspējas uzlabojumi, ieskaitot palaišanu</li>
+          <li xml:lang="lv">Vispārīgi veiktspējas uzlabojumi, ieskaitot palaišanu</li>
           <li xml:lang="nl">Algemene prestatieverbeteringen, inclusief opstartproblemen</li>
           <li xml:lang="nn">Generelle ytingsforbetringar, blant anna ved oppstart</li>
           <li xml:lang="pt-BR">Melhorias gerais de desempenho, incluindo na inicialização</li>
@@ -303,7 +303,7 @@ SPDX-License-Identifier: CC0-1.0
           <li xml:lang="ka">კოდის რეფაქტორინგი და თარგმანის გაუმჯობესებები</li>
           <li xml:lang="ko">일반 코드 리팩토링 및 번역 업데이트</li>
           <li xml:lang="lt">Bendri kodo pertvarkymo ir vertimų atnaujinimai</li>
-          <li xml:lang="lv">Pamata koda pārstrukturēšana un tulkojumu atjauninājumi</li>
+          <li xml:lang="lv">Vispārīga koda pārstrukturēšana un tulkojumu atjauninājumi</li>
           <li xml:lang="nl">Algemene herziening van code en vertaalupdates</li>
           <li xml:lang="nn">Generell kode­refaktorering og oppdaterte omsetjingar</li>
           <li xml:lang="pt-BR">Atualizações gerais de refatoração do código e tradução</li>
@@ -413,7 +413,7 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="ka">AudioTube -ს შეუძლია მოძებნოს მუსიკა YouTube-ზე, გაჩვენოთ ალბომებისა და შემსრულებლების სია, დაუკრას დაგენერირებული დასაკრავი სიები, ალბომები და საშუალებას გაძლევთ, თქვენი დასაკრავი სია შექმნათ. ის მორგებულია მობილურ კომპიუტერებზე და ნოუთბუქებზე.</p>
     <p xml:lang="ko">AudioTube는 YouTube Music을 검색하고, 앨범과 아티스트를 표시하고, 자동 생성된 재생 목록, 앨범을 재생하고, 사용자 정의 재생 목록을 만들 수 있습니다. 휴대폰과 데스크톱 컴퓨터 둘 다에서 사용할 수 있습니다.</p>
     <p xml:lang="lt">AudioTube gali atlikti paiešką „YouTube Music“, išvardyti albumus ir atlikėjus, atkurti automatiškai sugeneruotus grojaraščius, albumus ir leidžia sudaryti savo asmeninį grojaraštį. AudioTube yra pritaikyta kompiuteriams bei mobiliesiems telefonams.</p>
-    <p xml:lang="lv">Ar „AudioTube“ varat meklēt „YouTube Music“, uzskaitīt albumus un izpildītājus, atskaņot automātiski izveidotus repertuārus, albumus un veidot savu repertuāru. Programma ir piemērota lietošanai mobilajos tālruņos un datoros.</p>
+    <p xml:lang="lv">Ar „AudioTube“ varat meklēt „YouTube Music“, uzskaitīt albumus un izpildītājus, atskaņot automātiski izveidotus atskaņošanas sarakstus, albumus un veidot savu atskaņošanas sarakstu. Programma ir piemērota lietošanai mobilajos tālruņos un datoros.</p>
     <p xml:lang="nl">AudioTube kan in YouTube Music zoeken, een lijst maken van albums en artiesten, automatically gegenereerde afspeellijsten, albums afspelen en biedt u het samenstellen van uw eigen afspeellijst. Het is aangepast aan mobiele telefoons en bureaubladcomputers.</p>
     <p xml:lang="nn">Med AudioTube kan du søkja på YouTube Music, visa album og artistar, spela automatiske genererte spelelister og album samt laga eigne spelelister. Programmet er tilpassa både mobiltelefonar og datamaskiner.</p>
     <p xml:lang="pl">AudioTube może przeszukiwać serwis YouTube Music, wypisać albumy i wykonawców, odtwarzać samoczynnie utworzone listy odtwarzania, albumy oraz umożliwia tworzenie własnych list odtwarzania. Jest dostosowana do telefonów i komputerów.</p>
