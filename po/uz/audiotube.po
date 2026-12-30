@@ -508,7 +508,7 @@ msgstr "Pleylistga qöşiş"
 #, kde-format
 msgctxt "YouTube Music is a music streaming service by Google"
 msgid "Stream music from YouTube Music"
-msgstr "YouTube Musicʼdan musiqa strim qiliş"
+msgstr "YouTube Musicdan musiqa strim qiliş"
 
 #: main.cpp:56
 #, kde-format
